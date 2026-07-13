@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "game": "stickman-ragdoll-2d",
+  "generatedAt": "2026-07-13T06:53:39.891Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/StickmanRagdoll2D.wasm": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 26930045,
+      "sha256": "fcfc6b99c3d0448e0d90b3f6e73e50a2080cfe6dfae133e093a3dff839960d81",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-fcfc6b99c3d0448e/part-000.bin",
+          "size": 19922944,
+          "sha256": "62ec00406bda51ad192af33fb7a179c663c80574b0af4c6f5a601f3bfb48f299"
+        },
+        {
+          "path": "_unity_chunks/wasm-fcfc6b99c3d0448e/part-001.bin",
+          "size": 7007101,
+          "sha256": "2d2f782f510e4fec596fdbd4435357c553ed29d5135864fa58852ad8f2cdce57"
+        }
+      ]
+    }
+  }
+}
